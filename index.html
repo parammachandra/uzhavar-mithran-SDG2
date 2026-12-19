@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e5f3d" />
+  <meta name="description" content="UzhavarMithran (Farmer's Friend) — Simple daily farming guidance in Tamil. Phase 1 prototype with sample data supporting SDG 2: Zero Hunger." />
+  <title>UzhavarMithran — உழவர் மித்ரன்</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" id="skip-link">Skip to content</a>
+
+  <div class="app-backdrop">
+    <div class="device-frame" id="app-root" role="application" aria-label="UzhavarMithran prototype app">
+      <!-- Dynamic app screens render here -->
+      <noscript>
+        <div class="noscript-box">
+          <h1>UzhavarMithran — உழவர் மித்ரன்</h1>
+          <p>Please enable JavaScript to use this interactive prototype.</p>
+        </div>
+      </noscript>
+    </div>
+
+    <!-- Subtle desktop reviewer note outside phone frame -->
+    <aside class="desktop-reviewer-note" aria-label="Prototype information">
+      <div class="reviewer-badge">Phase 1 Prototype</div>
+      <h2>UzhavarMithran</h2>
+      <p class="reviewer-subtitle">உழவர் மித்ரன் · Farmer’s Friend</p>
+      <p class="reviewer-desc">
+        Mobile-first prototype showing simple daily farming guidance in Tamil.
+        All farm, weather, leaf, soil, and price figures shown here are <strong>sample data only</strong>.
+      </p>
+      <ul class="reviewer-list">
+        <li><span class="dot-ok" aria-hidden="true"></span><span><strong>Demo login:</strong> one tap, no signup or payment</span></li>
+        <li><span class="dot-ok" aria-hidden="true"></span><span><strong>Tamil first:</strong> toggle TA / EN anytime</span></li>
+        <li><span class="dot-warn" aria-hidden="true"></span><span><strong>No live AI or sensors:</strong> Phase 2 future features</span></li>
+        <li><span class="dot-warn" aria-hidden="true"></span><span><strong>15–20% less water:</strong> target, not a proven result</span></li>
+      </ul>
+      <p class="reviewer-foot">Resize narrower or open on a phone for full-screen view.</p>
+    </aside>
+  </div>
+
+  <!-- Accessible Modal Container -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="i18n.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
